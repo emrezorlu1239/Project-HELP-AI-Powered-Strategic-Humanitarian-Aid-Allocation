@@ -40,5 +40,5 @@ Our model is transparent. The coefficients show that **Child Mortality** is the 
    ```bash
    git clone [https://github.com/emrezorlu1239/Project-HELP-AI-Powered-Strategic-Humanitarian-Aid-Allocation.git](https://github.com/emrezorlu1239/Project-HELP-AI-Powered-Strategic-Humanitarian-Aid-Allocation.git)
 ## Author: Emre Zorlu
-##Data Source: HELP International Country Data
-##Tools: PCA, K-Means, Logistic Regression, GridSearchCV, LazyPredict
+## Data Source: HELP International Country Data
+## Tools: PCA, K-Means, Logistic Regression, GridSearchCV, LazyPredict
